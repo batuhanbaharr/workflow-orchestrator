@@ -4,8 +4,8 @@ import com.workflow.domain.Task;
 
 public class HttpTask extends Task {
 
-    public HttpTask(String name, String id){
-        super(name,id);
+    public HttpTask(String id, String name){
+        super(id,name);
     }
 
     @Override
